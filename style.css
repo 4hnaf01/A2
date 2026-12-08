@@ -5,7 +5,7 @@
 
 :root {
   /* ---- Palette: Obsidian & Champagne Gold (edit these to re-theme the site) ---- */
-  --obsidian:   #151412;   /* main background */
+  --obsidian:   #131210;   /* main background */
   --surface:    #22201D;   /* cards and sections */
   --edge:       #39342D;   /* borders and secondary surfaces */
   --gold:       #C6A96C;   /* primary accent: champagne gold */
