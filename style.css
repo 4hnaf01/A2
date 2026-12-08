@@ -1219,7 +1219,7 @@ html.modal-open { overflow: hidden; }   /* stops the page scrolling behind the p
   pointer-events: none;
   will-change: transform;     /* moved by script.js */
 }
-.cursor-glow-main { width: 250px; height: 250px; margin: -125px 0 0 -125px; }
+.cursor-glow-main { width: 110px; height: 110px; margin: -55px 0 0 -55px; }
 .cursor-glow-core { width: 110px; height: 110px; margin: -55px 0 0 -55px; }
 
 .cursor-glow-inner {
