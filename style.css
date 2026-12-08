@@ -11,7 +11,7 @@
   --gold:       #C6A96C;   /* primary accent: champagne gold */
   --gold-light: #DCC594;   /* lighter gold for hover, active states and small text on dark */
   --gold-deep:  #A8894C;   /* deeper gold for gradient ends */
-  --on-gold:    #151412;   /* text and icons that sit on a gold surface */
+  --on-gold:    #0A0A0A;   /* text and icons that sit on a gold surface */
   --accent-rgb: 198, 169, 108;   /* the gold as r, g, b (for soft tints) */
   --gold-grad:  linear-gradient(135deg, #D8C18B 0%, #C6A96C 52%, #B3924F 100%);   /* buttons */
 
